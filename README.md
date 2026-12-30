@@ -39,6 +39,7 @@ git sparse-checkout set walled_tiers/4k/minimal walled_tiers/8k
 Images are categorized by horizontal width:
 
 - 8k: \>= 7680px
+- 5k: \>= 5120px
 - 4k: \>= 3840px
 - 1440p: \>= 2560px
 - 1080p: \>= 1920px
